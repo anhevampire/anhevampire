@@ -1,1 +1,1 @@
-# crimsn
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=nmyasck7etdneo0wu2h30ajbc&cover_image=true&theme=default&show_offline=true&background_color=121212&interchange=true&profanity=false&hide_remaster=false&bar_color=968d8d&bar_color_cover=false)](https://spotify-github-profile.kittinanx.com/api/view?uid=nmyasck7etdneo0wu2h30ajbc&redirect=true)
