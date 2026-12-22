@@ -1,1 +1,2 @@
   [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=nmyasck7etdneo0wu2h30ajbc&cover_image=false&theme=default&show_offline=true&background_color=000000&interchange=true&profanity=false&hide_remaster=false&bar_color=8c0808&bar_color_cover=false)](https://spotify-github-profile.kittinanx.com/api/view?uid=nmyasck7etdneo0wu2h30ajbc&redirect=true)
+https://64.media.tumblr.com/ba262a71cf80d96d2cb8a9c81bb97546/5e0ee0d65d49b4fd-60/s400x600/bb5a03fda630715ce2e6a75ef6760db5d8ee78ff.pnj
